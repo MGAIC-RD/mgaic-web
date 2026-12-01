@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="MGAIC · Santo Domingo, República Dominicana">
+<link rel="canonical" href="https://mgaic.com.do/">
+<title>MGAIC</title>
+<!-- SR-14 v1.0 · 30/11/2026 · Landing provisional. Sin recursos externos, sin cookies, sin analítica, sin formularios. -->
+<style>
+  :root{
+    --mg-primary:#2B4590; --mg-dark:#1B2C5C; --mg-accent:#2A8FC4; --mg-gray:#807F80; --mg-bg:#F5F7FB;
+    --text:#1B2C5C; --muted:#5d6472;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    background:var(--mg-bg); color:var(--text);
+    display:flex; flex-direction:column; min-height:100vh;
+  }
+  header{
+    background:var(--mg-dark); color:#fff;
+    display:flex; justify-content:flex-end; padding:12px 16px;
+  }
+  .lang{display:flex; gap:4px}
+  .lang button{
+    font:inherit; font-size:.85rem; letter-spacing:.04em;
+    background:transparent; color:#cfd8ec; border:1px solid transparent;
+    padding:6px 10px; border-radius:6px; cursor:pointer;
+  }
+  .lang button[aria-pressed="true"]{color:#fff; border-color:rgba(255,255,255,.45)}
+  .lang button:focus-visible{outline:2px solid var(--mg-accent); outline-offset:2px}
+  .hero{
+    background:var(--mg-dark); color:#fff;
+    padding:56px 16px 72px; text-align:center;
+    position:relative; overflow:hidden;
+  }
+  .hero::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:6px;
+    background:linear-gradient(90deg,var(--mg-primary),var(--mg-accent));
+  }
+  .hero svg{width:min(260px,60vw); height:auto; display:block; margin:0 auto 28px}
+  .hero h1{font-weight:600; font-size:clamp(1.4rem,3.4vw,2rem); margin:0 0 10px; letter-spacing:.01em}
+  .hero p{margin:0 auto; max-width:36rem; color:#cfd8ec; font-size:1.05rem; line-height:1.5}
+  main{flex:1; display:flex; justify-content:center; padding:40px 16px}
+  .card{
+    background:#fff; border-radius:12px; max-width:34rem; width:100%;
+    padding:28px 24px; box-shadow:0 1px 3px rgba(27,44,92,.08),0 8px 24px rgba(27,44,92,.06);
+  }
+  .card h2{margin:0 0 16px; font-size:1.05rem; color:var(--mg-primary); font-weight:600}
+  dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:10px 16px}
+  dt{color:var(--muted); font-size:.9rem}
+  dd{margin:0; overflow-wrap:anywhere}
+  a{color:var(--mg-primary)}
+  footer{color:var(--mg-gray); font-size:.85rem; text-align:center; padding:20px 16px 28px}
+</style>
+</head>
+<body>
+<header>
+  <nav class="lang" aria-label="Idioma / Langue / Language">
+    <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <!-- Isotipo MG (mg_isotipo_blanco.svg). En la versión final puede sustituirse por mg_completo_blanco.svg -->
+  <svg role="img" aria-label="MGAIC" viewBox="0 0 4445 2706" xmlns="http://www.w3.org/2000/svg"><path fill="#FFFFFF" fill-rule="evenodd" d="M1659.00 1277.00 L1627.00 1277.00 L1623.00 1281.00 L1087.00 2565.00 L1088.00 2566.00 L1826.00 2566.00 L1826.00 2558.00 L1661.00 1282.00Z M255.00 1214.00 L246.00 1269.00 L60.00 2559.00 L792.00 2560.00 L793.00 2558.00 L299.00 1317.00 L259.00 1217.00 L257.00 1214.00Z M1449.00 145.00 L476.00 145.00 L474.00 147.00 L931.00 1363.00 L948.00 1405.00 L951.00 1404.00 L1448.00 154.00 L1450.00 148.00Z M3035.00 64.00 L2949.00 73.00 L2868.00 86.00 L2802.00 100.00 L2719.00 122.00 L2648.00 145.00 L2570.00 175.00 L2519.00 198.00 L2440.00 240.00 L2383.00 276.00 L2320.00 323.00 L2282.00 356.00 L2244.00 394.00 L2230.00 411.00 L2213.00 438.00 L2204.00 456.00 L2194.00 482.00 L2188.00 507.00 L2186.00 524.00 L2187.00 559.00 L2317.00 1443.00 L2437.00 2215.00 L2453.00 2303.00 L2469.00 2371.00 L2488.00 2433.00 L2506.00 2473.00 L2520.00 2495.00 L2541.00 2520.00 L2560.00 2537.00 L2583.00 2553.00 L2611.00 2568.00 L2638.00 2579.00 L2666.00 2588.00 L2707.00 2598.00 L2807.00 2616.00 L2883.00 2627.00 L2972.00 2637.00 L3047.00 2643.00 L3166.00 2646.00 L3247.00 2643.00 L3318.00 2637.00 L3386.00 2628.00 L3443.00 2618.00 L3489.00 2608.00 L3571.00 2586.00 L3623.00 2569.00 L3683.00 2546.00 L3737.00 2522.00 L3790.00 2495.00 L3840.00 2466.00 L3893.00 2431.00 L3932.00 2402.00 L3978.00 2364.00 L4009.00 2336.00 L4061.00 2284.00 L4095.00 2246.00 L4139.00 2191.00 L4162.00 2159.00 L4202.00 2097.00 L4236.00 2036.00 L4259.00 1989.00 L4279.00 1943.00 L4303.00 1880.00 L4324.00 1815.00 L4337.00 1768.00 L4349.00 1718.00 L4362.00 1652.00 L4372.00 1586.00 L4379.00 1522.00 L4385.00 1420.00 L4385.00 1322.00 L4381.00 1246.00 L3173.00 1245.00 L3171.00 1247.00 L3171.00 1691.00 L3173.00 1693.00 L3670.00 1693.00 L3672.00 1695.00 L3670.00 1722.00 L3665.00 1754.00 L3655.00 1798.00 L3639.00 1847.00 L3629.00 1871.00 L3613.00 1903.00 L3587.00 1944.00 L3554.00 1984.00 L3537.00 2001.00 L3509.00 2025.00 L3461.00 2057.00 L3402.00 2086.00 L3343.00 2108.00 L3287.00 2123.00 L3250.00 2130.00 L3211.00 2135.00 L3184.00 2137.00 L3117.00 2137.00 L3082.00 2134.00 L3026.00 2125.00 L2969.00 2110.00 L2911.00 2088.00 L2854.00 2059.00 L2803.00 2026.00 L2753.00 1986.00 L2695.00 1928.00 L2666.00 1893.00 L2641.00 1859.00 L2602.00 1796.00 L2567.00 1725.00 L2549.00 1680.00 L2536.00 1642.00 L2515.00 1563.00 L2505.00 1509.00 L2500.00 1472.00 L2494.00 1392.00 L2494.00 1327.00 L2499.00 1258.00 L2507.00 1202.00 L2525.00 1121.00 L2534.00 1090.00 L2558.00 1022.00 L2580.00 971.00 L2606.00 919.00 L2624.00 887.00 L2646.00 853.00 L2669.00 822.00 L2690.00 797.00 L2728.00 758.00 L2748.00 740.00 L2793.00 705.00 L2851.00 669.00 L2903.00 644.00 L2948.00 627.00 L2978.00 618.00 L3037.00 605.00 L3100.00 598.00 L3181.00 599.00 L3223.00 604.00 L3260.00 611.00 L3295.00 620.00 L3326.00 630.00 L3375.00 650.00 L3407.00 666.00 L3438.00 684.00 L3475.00 709.00 L3502.00 730.00 L3532.00 756.00 L3571.00 795.00 L3599.00 827.00 L3624.00 859.00 L3654.00 903.00 L3675.00 938.00 L3691.00 969.00 L3696.00 970.00 L4252.00 732.00 L4238.00 697.00 L4208.00 635.00 L4168.00 565.00 L4126.00 503.00 L4096.00 464.00 L4069.00 432.00 L4004.00 365.00 L3973.00 337.00 L3934.00 305.00 L3905.00 283.00 L3857.00 250.00 L3783.00 206.00 L3710.00 170.00 L3665.00 151.00 L3614.00 132.00 L3518.00 103.00 L3423.00 82.00 L3328.00 68.00 L3242.00 61.00 L3107.00 60.00Z"/></svg>
+  <h1 data-i18n="title">Sitio web en construcción</h1>
+  <p data-i18n="lead">Estamos preparando nuestra nueva web. Mientras tanto, puede contactarnos por los medios indicados.</p>
+</section>
+
+<main>
+  <section class="card" aria-labelledby="c-title">
+    <h2 id="c-title" data-i18n="contact">Contacto</h2>
+    <dl>
+      <dt data-i18n="email">Correo</dt>
+      <dd><a href="mailto:info@mgaic.com.do">info@mgaic.com.do</a></dd>
+      <dt data-i18n="phone">Teléfono</dt>
+      <dd><a href="tel:+18095220146">+1 (809) 522-0146</a></dd>
+      <dt data-i18n="address">Dirección</dt>
+      <dd>Calle El Vergel 27, 2.º nivel<br>La Esperilla, Santo Domingo, D.N. 10107<br>República Dominicana</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>© <span id="y">2026</span> MGAIC</footer>
+
+<script>
+(function(){
+  var T={
+    es:{title:"Sitio web en construcción",lead:"Estamos preparando nuestra nueva web. Mientras tanto, puede contactarnos por los medios indicados.",contact:"Contacto",email:"Correo",phone:"Teléfono",address:"Dirección"},
+    fr:{title:"Site web en construction",lead:"Nous préparons notre nouveau site. En attendant, vous pouvez nous contacter par les moyens indiqués.",contact:"Contact",email:"E-mail",phone:"Téléphone",address:"Adresse"},
+    en:{title:"Website under construction",lead:"We are preparing our new website. In the meantime, you can reach us through the contacts below.",contact:"Contact",email:"Email",phone:"Phone",address:"Address"}
+  };
+  function set(l){
+    if(!T[l]) l="es";
+    document.documentElement.lang=l;
+    document.querySelectorAll("[data-i18n]").forEach(function(e){e.textContent=T[l][e.getAttribute("data-i18n")];});
+    document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===l?"true":"false");});
+    try{localStorage.setItem("lang",l);}catch(e){}
+  }
+  document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){set(b.dataset.lang);});});
+  var saved=null; try{saved=localStorage.getItem("lang");}catch(e){}
+  var nav=(navigator.language||"es").slice(0,2);
+  set(saved||(T[nav]?nav:"es"));
+  document.getElementById("y").textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
